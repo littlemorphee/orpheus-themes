@@ -41,6 +41,27 @@
       "description": "Windows 98 style theme with classic UI elements",
       "author": "roseratugo",
       "tags": ["retro", "windows", "nostalgic", "90s"]
+    },
+    {
+      "name": "@littlemorphee/orpheus-theme-neon",
+      "displayName": "Neon",
+      "description": "Cyberpunk neon glow theme with scanline overlay and pulsing accent bar",
+      "author": "littlemorphee",
+      "tags": ["cyberpunk", "neon", "glow", "dark"]
+    },
+    {
+      "name": "@littlemorphee/orpheus-theme-vinyl",
+      "displayName": "Vinyl",
+      "description": "Warm analog theme with a spinning vinyl record and album art as label",
+      "author": "littlemorphee",
+      "tags": ["retro", "vinyl", "analog", "animated"]
+    },
+    {
+      "name": "@littlemorphee/orpheus-theme-terminal",
+      "displayName": "Terminal",
+      "description": "Retro terminal theme with green monospace text, blinking cursor and scanlines",
+      "author": "littlemorphee",
+      "tags": ["terminal", "hacker", "retro", "monospace"]
     }
   ]
 }
